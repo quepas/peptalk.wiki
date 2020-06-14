@@ -13,7 +13,7 @@
       * Event length EL [`uint8_t`]
       * Event content [`EL * sizeof(char)`]
   * Measurements of performance events
-    * Number of all measurements/rows? [`uint32_t`]
+    * Number of observations (row of measurement values) [`uint32_t`]
     * Measurements [`NE * sizeof(long long int)`]
     * Instruction address [`if(IAF) then sizeof(inst_address_t)`]; usually, `inst_address_t == unsigned long`
   * Trace end tag [`"@end"`]
