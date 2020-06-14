@@ -1,7 +1,7 @@
 * Format tag [`"pep"`]
 * Format version [`uint16_t`]
 * Number of profile traces N [`uint16_t`]
-* Has instruction address flag [`bool`]
+* Has instruction address flag IAF [`bool`]
 * 1..N profile traces:
   * Trace start tag [`"@start"`]
   * Trace header
@@ -12,4 +12,8 @@
     * 1..NE performance events
       * Event length EL [`uint8_t`]
       * Event content [`EL * sizeof(char)`]
+  * Measurements of performance events
+    * Number of all measurements/rows? [`uint32_t`]
+    * Measurements [`NE * sizeof(long long int)`]
+    * Instruction address [`if(IAF) then sizeof(inst_address_t)`]; usually, `inst_address_t == unsigned long`
   * Trace end tag [`"@end"`]
