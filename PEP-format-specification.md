@@ -1,7 +1,8 @@
-* Format tag [`"pep"`]
-* Format version [`uint16_t`]
-* Number of profile traces N [`uint16_t`]
-* Has instruction address flag IAF [`bool`]
+* File header
+  * Format tag [`"pep"`]
+  * Format version [`uint16_t`]
+  * Number of profile traces N [`uint16_t`]
+  * Has instruction address flag IAF [`bool`]
 * 1..N profile traces:
   * Trace start tag [`"@start"`]
   * Trace header
