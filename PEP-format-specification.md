@@ -1,7 +1,7 @@
 * File header
   * Format tag [`"pep"`]
   * Format version [`uint16_t`]
-  * Number of profile traces N [`uint16_t`] **this changes!**
+  * Number of profile traces N [`uint16_t`] **this changes!** // TODO: is it needed at all? We could just while-loop over available traces
   * Has instruction address flag IAF [`bool`]
 * 1..N profile traces:
   * Trace start tag [`"@start"`]
