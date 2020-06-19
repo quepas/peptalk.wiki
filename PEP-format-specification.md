@@ -1,7 +1,7 @@
 * File header
   * Format tag [`"pep"`]
   * Format version [`uint16_t`]
-  * Number of profile traces N [`uint16_t`] **this changes!** // TODO: is it needed at all? We could just while-loop over available traces
+  * Number of profile traces N [`uint16_t`]
   * Has instruction address flag IAF [`bool`]
 * 1..N profile traces:
   * Trace start tag [`"@start"`]
@@ -14,7 +14,7 @@
       * Event length `EL` [`uint8_t`]
       * Event content [`EL * sizeof(char)`]
   * Measurements of performance events
-    * Number of observations (row of measurement values) [`uint32_t`] **this changes!**
+    * Number of observations (row of measurement values) [`uint32_t`]
     * Measurements [`NE * sizeof(long long int)`]
     * Instruction address [`if(IAF) then sizeof(inst_address_t)`]; usually, `inst_address_t == unsigned long`
   * Trace end tag [`"@end"`]
